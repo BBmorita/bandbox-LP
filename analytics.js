@@ -13,7 +13,7 @@
 (function () {
   'use strict';
 
-  var GA_ID = ''; // 例: 'G-XXXXXXXXXX'
+  var GA_ID = 'G-1YT59B9G0F';
 
   // --- 印の取り出し（英数字・ハイフン・アンダースコア、40文字まで） ---
   function mark(name) {
